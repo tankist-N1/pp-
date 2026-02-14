@@ -1,0 +1,135 @@
+/* ===== MONITORING PAGE STYLES ===== */
+.monitoring__container {
+  padding: 20px;
+  height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+}
+
+.monitoring__content {
+  display: flex;
+  gap: 30px;
+  flex: 1;
+  margin-bottom: 30px;
+}
+
+.monitoring__video-section {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.monitoring__stats-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 300px;
+}
+
+.monitoring__additional-info {
+  flex: 1;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(148, 185, 255, 0.2);
+  border-radius: 15px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.info-card__icon {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.info-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, var(--white), var(--light-electric));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.info-card__items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-card__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info-card__item:last-child {
+  border-bottom: none;
+}
+
+.info-card__item span {
+  color: var(--light-electric);
+  font-size: 12px;
+}
+
+.info-card__item strong {
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.monitoring__controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(148, 185, 255, 0.2);
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .monitoring__content {
+    flex-direction: column;
+  }
+  
+  .monitoring__stats-section {
+    flex-direction: row;
+    min-width: auto;
+  }
+  
+  .monitoring__additional-info {
+    flex: 1;
+  }
+}
+
+@media (max-height: 800px) {
+  .monitoring__container {
+    height: calc(100vh - 100px);
+  }
+}
+
+/* Анимация появления */
+@keyframes monitoringAppear {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.monitoring__content {
+  animation: monitoringAppear 0.8s ease-out;
+}

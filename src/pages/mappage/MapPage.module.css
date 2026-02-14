@@ -1,0 +1,43 @@
+.map-page__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  height: calc(100vh - 120px);
+}
+
+.map-page__controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.map-page__selection {
+  background: rgba(0, 7, 255, 0.2);
+  border: 1px solid var(--electric-blue);
+  border-radius: 10px;
+  padding: 15px 25px;
+  color: var(--white);
+  font-size: 18px;
+  animation: selectionAppear 0.5s ease-out;
+}
+
+@keyframes selectionAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Адаптивность */
+@media (max-height: 800px) {
+  .map-page__container {
+    height: calc(100vh - 100px);
+    gap: 20px;
+  }
+}

@@ -1,0 +1,122 @@
+/* ===== OCCUPANCY COUNTER STYLES ===== */
+.occupancy-counter {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(148, 185, 255, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 0 auto;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Добавлено для Safari */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.occupancy-counter__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.occupancy-counter__icon {
+  font-size: 32px;
+  filter: drop-shadow(0 0 10px rgba(0, 7, 255, 0.5));
+}
+
+.occupancy-counter__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--white);
+  text-align: center;
+  background: linear-gradient(90deg, var(--white), var(--light-electric));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.occupancy-counter__main {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.occupancy-counter__number {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 5px;
+  text-shadow: 0 0 20px currentColor;
+  transition: color 0.5s ease;
+}
+
+.occupancy-counter__label {
+  color: var(--light-electric);
+  font-size: 16px;
+}
+
+.occupancy-counter__progress {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.occupancy-counter__progress-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: all 0.5s ease;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.occupancy-counter__status {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px currentColor;
+  transition: color 0.5s ease;
+}
+
+.occupancy-counter__details {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.occupancy-counter__detail {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.occupancy-counter__detail span {
+  display: block;
+  color: var(--light-electric);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.occupancy-counter__detail strong {
+  color: var(--white);
+  font-size: 14px;
+}
+
+/* Анимация появления */
+@keyframes counterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.occupancy-counter {
+  animation: counterAppear 0.8s ease-out;
+}

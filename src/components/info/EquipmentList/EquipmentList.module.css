@@ -1,0 +1,60 @@
+/* ===== EQUIPMENT LIST STYLES ===== */
+.equipment-list {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(148, 185, 255, 0.2);
+  border-radius: 15px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.equipment-list__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, var(--white), var(--light-electric));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+}
+
+.equipment-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.equipment-list__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border-left: 3px solid var(--light-electric);
+}
+
+.equipment-list__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.equipment-list__name {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.equipment-list__quantity {
+  color: var(--light-electric);
+  font-size: 12px;
+}
+
+.equipment-list__status {
+  font-size: 12px;
+  font-weight: 600;
+  text-shadow: 0 0 5px currentColor;
+}
